@@ -28,9 +28,13 @@ export default defineConfig({
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
 acceptDownloads: true,
+
+
     
     launchOptions: {
      slowMo: 1000, 
+     timeout :30*1000,
+     
    },
    
 

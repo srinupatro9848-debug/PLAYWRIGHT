@@ -21,6 +21,7 @@ await page.goto('https://png2pdf.com/')
 
 await page.locator('#uploadBtn').setInputFiles('screenshots/test.png')
 
+await page.waitForTimeout(3000)
 const [download] = await Promise.all([
 
 page.waitForEvent('download'),
