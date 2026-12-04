@@ -15,7 +15,7 @@ await expect(page.locator('(//*[contains (text(), "EN")])[3]')).toContainText('E
 })
 
 
-test.only ('download', async({page})=>{
+test('download', async({page})=>{
 
 await page.goto('https://png2pdf.com/')
 
