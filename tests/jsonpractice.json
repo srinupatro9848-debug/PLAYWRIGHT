@@ -3,5 +3,17 @@
     {
       "username": "standard_user",
       "password": "secret_sauce"
-    }
+    },
+
+
+"amazon" :
+{
+
+"username": "standard_user",
+      "password": "secret_sauce"
+
+
+
+}
+
 }

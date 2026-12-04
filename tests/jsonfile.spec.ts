@@ -8,8 +8,8 @@ test ('test case', async({page})=>{
  
     await page.goto('https://www.saucedemo.com/')
     await page.getByPlaceholder('Username').fill(myuser);
-    await page.locator('#password').fill(mypassword);
-    await page.locator('#login-button').click();
+    await page.getByPlaceholder('Password', ).fill(mypassword);
+    await page.getByRole('button', ).click();
  
  
 })
