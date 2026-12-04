@@ -9,7 +9,7 @@ async newwindow(){
 
 
 
- const [newpage] = await Promise.all([
+  const [newpage] = await Promise.all([
   this.page.waitForEvent('popup'),
     await this.page.click("//h2[@class='a-size-medium a-spacing-none a-color-base a-text-normal'][1]")
  

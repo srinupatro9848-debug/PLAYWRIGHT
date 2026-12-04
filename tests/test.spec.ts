@@ -1,6 +1,6 @@
 import {test, expect} from '@playwright/test'
-import playwrightConfig from '../playwright.config'
-import path from 'path'
+// import playwrightConfig from '../playwright.config'
+// import path from 'path'
 // test.skip('name', async({page})=>{
 
 
