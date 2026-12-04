@@ -33,20 +33,33 @@ Use a public method to return its value.
 class Car {
  
 //vairables
-name:string='AUDI';
+//name:string='AUDI';
  
 //methods
-drive(username:string){
-console.log('drive method');
+
+drive(key:string) : void
+ 
+drive(key:number) : void
+ 
+
+drive(key:any)
+{
+if(typeof key==='string'){
+console.log('this is string')
+
 }
- 
-// drive(key:number){
-// console.log('drive method');
-// }
- 
+
+else if(typeof key==='number'){
+
+console.log('this is number')
+
+}
+
+}
+
+
 }
  
 const obj = new Car();
- obj.drive('venky');
-
-//console.log(obj.drive('venky'))
+ obj.drive(123);
+console.log(obj.drive)

@@ -8,7 +8,7 @@ await page.goto('https://png2pdf.com/')
 
 await page.locator('#uploadBtn').setInputFiles('screenshots/test.png')
 
-const [download] = await Promise.all([
+const [downloads] = await Promise.all([
 
 page.waitForEvent('download'),
 
@@ -17,11 +17,11 @@ await page.locator('#downloadAllBtn').click()
 
 ])
 
-await download.saveAs('pdffile.pdf')
+//await download.saveAs('pdffile.pdf')
 
-// const storage = path.join('download.suggestedFilename()')
+ const storage = path.join(downloads.suggestedFilename())
 
-// await download.saveAs('storage')
+ await downloads.saveAs('file')
 
 
 })
