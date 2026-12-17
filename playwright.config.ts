@@ -33,7 +33,7 @@ acceptDownloads: true,
     
     launchOptions: {
      slowMo: 1000, 
-     timeout :30*1000,
+     //timeout :30*1000,
      
    },
    

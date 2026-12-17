@@ -1,12 +1,12 @@
-import {test} from '@playwright/test'
-import {LoginPage} from './loginpage'
-
-test ('logingin', async({page})=>{
+import {test} from './customfixture'
 
 
-const login = new LoginPage(page)
+test ('logingin', async({logto})=>{
 
-await login.Logingin('standard_user', 'secret_sauce')
+
+//const login = new LoginPage(page)
+
+await logto.Logingin('standard_user', 'secret_sauce')
 
 
 
